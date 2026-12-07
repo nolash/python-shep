@@ -1,3 +1,5 @@
+- 0.4.0
+	* Change license to WTFPL
 - 0.3.6
 	* Remove logging import in state base class
 	* Skip advance state counter when adding a composite key
